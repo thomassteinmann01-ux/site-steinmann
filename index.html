@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Thomas Steinmann · Écologie physique des insectes · IRBI</title>
+<meta name="description" content="Thomas Steinmann, ingénieur de recherche CNRS à l'IRBI (UMR 7261, Tours) : mécanique des fluides expérimentale appliquée à la perception et à la locomotion des insectes.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="top">
+  <a class="brand" href="#/">Thomas Steinmann<small>Écologie physique · IRBI, UMR 7261</small></a>
+  <button class="burger" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+  <nav class="nav">
+    <a href="#/" data-r="">Accueil</a>
+    <a href="#/recherche" data-r="recherche">Recherche</a>
+    <a href="#/irbi" data-r="irbi">L'IRBI</a>
+    <a href="#/plateforme" data-r="plateforme">Plateforme</a>
+    <a href="#/publications" data-r="publications">Publications</a>
+    <a href="#/diffusion" data-r="diffusion">Diffusion</a>
+    <a href="#/galerie" data-r="galerie">Galerie</a>
+    <a class="cta" href="#/contact" data-r="contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+
+<!-- ============ ACCUEIL ============ -->
+<section class="page" data-page="">
+  <div class="hero">
+    <canvas id="water" aria-label="Simulation d'ondes capillaires à la surface de l'eau"></canvas>
+    <div class="tip">Cliquez ou glissez sur l'eau pour générer des ondes · un gerris rame en continu</div>
+    <div class="hero-txt">
+      <div class="k">Écologie physique · Mécanique des fluides expérimentale</div>
+      <h1>Comprendre le vivant <span>par la physique.</span></h1>
+      <p>Thomas Steinmann, ingénieur de recherche CNRS, responsable de la plateforme d'écologie physique de l'Institut de Recherche sur la Biologie de l'Insecte (UMR 7261, CNRS – Université de Tours).</p>
+      <div class="btns"><a class="btn" href="#/recherche">Axes de recherche</a><a class="btn ghost" href="#/publications">Publications</a></div>
+    </div>
+    <div class="hero-legend">Modèle : équation des ondes 2D amortie, conditions aux limites réfléchissantes</div>
+  </div>
+
+  <div class="wrap">
+    <div class="kpis">
+      <div><b data-count="pubs">0</b><span>publications et communications</span></div>
+      <div><b data-n="20">0</b><span>ans de recherche (2006–2026)</span></div>
+      <div><b data-n="4">0</b><span>pôles technologiques sur la plateforme</span></div>
+      <div><b data-n="10">0</b><span>techniques de mesure des écoulements</span></div>
+    </div>
+
+    <div class="two intro">
+      <div>
+        <div class="k">Thématique</div>
+        <h2>Les phénomènes physiques de la perception et de la locomotion des insectes</h2>
+      </div>
+      <div class="prose">
+        <p>Les insectes vivent dans des écoulements qu'ils perçoivent, qu'ils génèrent et qu'ils exploitent. Ses travaux appliquent la <strong>mécanique des fluides expérimentale</strong> à la morphologie fonctionnelle des organes sensoriels, de la détection aéro-acoustique par les soies mécanoréceptrices jusqu'à l'olfaction active, et à la <strong>dynamique de la locomotion à l'interface air-eau</strong>.</p>
+        <p>Au sein de l'équipe INOV de l'IRBI, il développe et met en œuvre les outils de métrologie optique de la plateforme : PIV 2D et stéréoscopique, PIV tomographique, suivi lagrangien 3D, µPIV, vélocimétrie et vibrométrie laser Doppler, caméras rapides.</p>
+        <p class="kw"><span>écologie physique</span><span>écologie sensorielle</span><span>couche limite</span><span>surface libre</span><span>biomimétisme</span><span>PIV</span></p>
+      </div>
+    </div>
+
+    <div class="k">Positionnement</div>
+    <h2>Un ancrage dans le laboratoire</h2>
+    <a class="nest" href="#/irbi">
+      <div class="n1"><em>Tutelles</em>CNRS · Institut Écologie et Environnement (INEE) &nbsp;|&nbsp; Université de Tours
+        <div class="n2"><em>Unité</em>IRBI · Institut de Recherche sur la Biologie de l'Insecte · UMR 7261
+          <div class="n3"><em>Équipe</em>INOV · Interactions organismes-environnement : mécanismes et réponses aux changements globaux
+            <div class="n4"><em>Thème</em>Écologie physique et bioinspiration
+              <div class="n5"><em>Plateforme</em>Plateforme d'écologie physique · responsable technique : T. Steinmann · responsable scientifique : J. Casas</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <span class="more">Découvrir l'IRBI →</span>
+    </a>
+
+    <div class="k" style="margin-top:80px">Axes de recherche</div>
+    <h2>Quatre questions, une démarche : observer, mesurer, modéliser, s'inspirer</h2>
+    <div class="axes4">
+      <a href="#/recherche/air" class="ax"><img src="img/grillon-soies.webp" alt="Soies sensorielles éclairées par une nappe laser" loading="lazy"><div><span class="k">Axe 1 · Mécanoréception</span><h3>Sentir l'air</h3><p>Détection des perturbations aérodynamiques par les soies des cerques du grillon.</p></div></a>
+      <a href="#/recherche/eau" class="ax"><img src="img/gerris.webp" alt="Gerris à la surface de l'eau" loading="lazy"><div><span class="k">Axe 2 · Interface air-eau</span><h3>Marcher sur l'eau</h3><p>Propulsion des gerris, ondes capillaires et tourbillons à surface libre.</p></div></a>
+      <a href="#/recherche/odeur" class="ax"><img src="img/antennes-papillon.webp" alt="Antennes pectinées d'un papillon de nuit" loading="lazy"><div><span class="k">Axe 3 · Olfaction</span><h3>Percevoir les odeurs</h3><p>Écoulement et capture des molécules odorantes par les antennes pectinées.</p></div></a>
+      <a href="#/recherche/predation" class="ax"><img src="img/proies-tourbillons.webp" alt="Lignes de courant autour d'un appendice de capture" loading="lazy" style="object-fit:contain;background:#fff"><div><span class="k">Axe 4 · Biomécanique</span><h3>Capturer des proies</h3><p>Mouvements rapides de capture et interactions avec le fluide.</p></div></a>
+    </div>
+
+    <div class="k" style="margin-top:80px">Dernières publications</div>
+    <h2>Travaux récents</h2>
+    <div id="latest" class="publist"></div>
+    <a class="btn ghost dark" href="#/publications">Toutes les publications →</a>
+  </div>
+</section>
+
+<!-- ============ RECHERCHE ============ -->
+<section class="page" data-page="recherche">
+  <div class="pagehead"><div class="wrap">
+    <div class="k">Recherche</div>
+    <h1>Écologie physique des insectes</h1>
+    <p>Chaque axe part d'un problème biologique (détecter un prédateur, se propulser, capter une odeur, saisir une proie), en isole la physique, la mesure par métrologie optique et la modélise, avant d'en tirer des principes pour des dispositifs bioinspirés.</p>
+    <div class="subnav">
+      <a href="#/recherche/air">1 · Sentir l'air</a><a href="#/recherche/eau">2 · Marcher sur l'eau</a><a href="#/recherche/odeur">3 · Percevoir les odeurs</a><a href="#/recherche/predation">4 · Capturer des proies</a>
+    </div>
+  </div></div>
+
+  <div class="wrap">
+  <!-- AXE 1 -->
+  <article class="axis" id="air">
+    <header><span class="num">01</span><div><div class="k">Mécanoréception · écologie sensorielle</div><h2>Sentir l'air</h2></div></header>
+    <div class="axis-grid">
+      <div class="prose">
+        <h4>Question</h4>
+        <p>Comment les soies filiformes des cerques du grillon des bois <i>Nemobius sylvestris</i> détectent-elles des mouvements d'air de très faible amplitude, et quelle information portent-elles sur l'attaque d'un prédateur ?</p>
+        <h4>Approche</h4>
+        <p>Caractérisation des couches limites oscillantes autour des appendices, mesure de la réponse mécanique des soies à des écoulements contrôlés, enregistrement de la signature aérodynamique de prédateurs (araignées-loups) en course et en attaque, puis transfert vers des réseaux de capteurs MEMS (projet européen CILIA, coordination J. Casas, avec l'Université de Twente).</p>
+        <h4>Résultats marquants</h4>
+        <ul class="results">
+          <li>Description des couches limites en écoulement oscillant autour des appendices d'arthropodes <a class="ref" href="#/publications?q=Air-flow sensitive hairs">Steinmann et al., 2006</a></li>
+          <li>Les soies détectent les hautes fréquences avec une efficacité mécanique proche du maximum <a class="ref" href="#/publications?q=near-maximal">Bathellier et al., 2012</a></li>
+          <li>Les perturbations d'écoulement générées par le prédateur alertent la proie dès le début de l'attaque <a class="ref" href="#/publications?q=Predator-induced">Casas &amp; Steinmann, 2014</a></li>
+          <li>L'hétérogénéité morphologique des soies traduit la signature complexe de l'écoulement d'une attaque <a class="ref" href="#/publications?q=morphological heterogeneity">Steinmann &amp; Casas, 2017</a></li>
+          <li>Perception de stimuli aérodynamiques d'approche (« looming ») <a class="ref" href="#/publications?q=looming">Clémençon et al., 2025</a></li>
+        </ul>
+        <h4>Méthodes</h4>
+        <p class="kw"><span>PIV 2D dans l'air</span><span>vibrométrie laser Doppler</span><span>caméras rapides</span><span>capteurs MEMS</span><span>électrophysiologie (coll.)</span></p>
+      </div>
+      <div class="media">
+        <figure><video src="video/grillon-fuite.mp4" muted loop playsinline controls preload="metadata"></video><figcaption>Comportement de fuite du grillon. Vidéo : F. Dupuy, J.-P. Christidès, J. Casas.</figcaption></figure>
+        <figure class="zoom"><img src="img/grillon-planche.webp" alt="Du capteur biologique au capteur biomimétique" loading="lazy"><figcaption>Du capteur biologique au réseau de poils biomimétiques. Projet européen CILIA ; capteurs : G. Krijnen, MESA+, Université de Twente. Cliquer pour agrandir.</figcaption></figure>
+      </div>
+    </div>
+  </article>
+
+  <!-- AXE 2 -->
+  <article class="axis" id="eau">
+    <header><span class="num">02</span><div><div class="k">Locomotion · hydrodynamique de surface libre</div><h2>Marcher sur l'eau</h2></div></header>
+    <div class="axis-grid">
+      <div class="prose">
+        <h4>Question</h4>
+        <p>Comment les gerris produisent-ils une poussée sur une interface déformable, quelle part revient aux ondes capillaires et aux tourbillons, et quelles contraintes physiques s'exercent sur les insectes de surface ?</p>
+        <h4>Approche</h4>
+        <p>Mesure simultanée de la topographie de la surface libre et du champ de vitesse tridimensionnel sous l'interface, observation de la structure hydrophobe des pattes, expériences sur pattes artificielles et simulation numérique. Le cadre comparatif inclut les gyrins et le genre <i>Rhagovelia</i>, adapté aux cours d'eau turbulents.</p>
+        <h4>Résultats marquants</h4>
+        <ul class="results">
+          <li>Génération instationnaire de motifs d'ondes par les gerris <a class="ref" href="#/publications?q=Unsteady wave">Steinmann et al., 2018</a></li>
+          <li>Méthode de mesure couplée topographie de l'interface / champ de vitesse 3D <a class="ref" href="#/publications?q=Coupled measurements">Steinmann et al., 2021</a></li>
+          <li>Singularité des mécanismes de propulsion du gerris <a class="ref" href="#/publications?q=Singularity">Steinmann et al., 2021</a></li>
+          <li>La traînée à l'interface contraint la taille corporelle des gyrins <a class="ref" href="#/publications?q=whirligig">Jami et al., 2021</a></li>
+          <li>L'éventail de <i>Rhagovelia</i>, innovation morphologique permettant la conquête des courants turbulents <a class="ref" href="#/publications?q=Rhagovelia">Steinmann et al., 2026</a></li>
+        </ul>
+        <h4>Méthodes</h4>
+        <p class="kw"><span>tomo-PIV</span><span>3D-PTV / suivi lagrangien</span><span>schlieren synthétique</span><span>caméras rapides</span><span>simulation numérique</span></p>
+      </div>
+      <div class="media">
+        <figure><video src="video/gerris-deplacement.mp4" muted loop playsinline controls preload="metadata"></video><figcaption>Déplacement du gerris à la surface de l'eau.</figcaption></figure>
+        <div class="pair">
+          <figure><video src="video/interface-air-eau.mp4" muted loop playsinline controls preload="metadata"></video><figcaption>Déformation de l'interface air-eau.</figcaption></figure>
+          <figure><video src="video/gerris-deformation.mp4" muted loop playsinline controls preload="metadata"></video><figcaption>Champ de déformation de la surface.</figcaption></figure>
+        </div>
+        <figure class="zoom"><img src="img/gerris-planche.webp" alt="Gerris : pattes hydrophobes, expériences et simulations" loading="lazy"><figcaption>Pattes hydrophobes, patte artificielle, expériences et simulations numériques. Cliquer pour agrandir.</figcaption></figure>
+      </div>
+    </div>
+  </article>
+
+  <!-- AXE 3 -->
+  <article class="axis" id="odeur">
+    <header><span class="num">03</span><div><div class="k">Olfaction · micro-physique de la capture</div><h2>Percevoir les odeurs</h2></div></header>
+    <div class="axis-grid">
+      <div class="prose">
+        <h4>Question</h4>
+        <p>Comment l'architecture des antennes pectinées des papillons de nuit (<i>Samia cynthia</i>) règle-t-elle le passage de l'air à travers l'antenne et la probabilité de capture des molécules de phéromone ?</p>
+        <h4>Approche</h4>
+        <p>Maquettes d'antennes à échelle agrandie imprimées en 3D, mesures d'écoulement en soufflerie et en cuve, simulation numérique, et étude du rôle des mouvements antennaires dans l'olfaction active (robot antenne). Travaux dirigés par Jérôme Casas, au cœur des thèses de Mourad Jaffar-Bandjee et de Nicolas Claverie.</p>
+        <h4>Résultats marquants</h4>
+        <ul class="results">
+          <li>Fuite et rapport de capture du flux à travers les antennes pectinées <a class="ref" href="#/publications?q=Leakiness">Jaffar-Bandjee et al., 2020</a></li>
+          <li>Les antennes pectinées maximisent l'efficacité de capture des odeurs à vitesse de vol intermédiaire <a class="ref" href="#/publications?q=intermediate flight">Jaffar-Bandjee et al., 2020, PNAS</a></li>
+          <li>Les oscillations antennaires comme mécanisme d'olfaction active et source de bioinspiration <a class="ref" href="#/publications?q=Oscillations">Claverie et al., 2022</a></li>
+          <li>La performance olfactive explique la dualité des architectures antennaires chez les lépidoptères <a class="ref" href="#/publications?q=duality">Jaffar-Bandjee et al., 2025</a></li>
+        </ul>
+        <h4>Méthodes</h4>
+        <p class="kw"><span>PIV 2D / stéréo</span><span>cuve mobile eau-huile</span><span>impression 3D</span><span>CFD</span><span>robotique</span></p>
+      </div>
+      <div class="media">
+        <figure><video src="video/robot-antenne.mp4" muted loop playsinline controls preload="metadata"></video><figcaption>Robot antenne : étude des mouvements antennaires.</figcaption></figure>
+        <figure class="zoom"><img src="img/antennes-planche.webp" alt="Antennes de papillon : observation, modèles, mesures et simulation" loading="lazy"><figcaption>Antennes pectinées, impressions 3D, mesures et simulations. Photo de maquette © M. Jaffar-Bandjee. Cliquer pour agrandir.</figcaption></figure>
+        <figure class="zoom"><img src="img/antenne-modele-flux.webp" alt="Maquette d'antenne dans un écoulement ensemencé" loading="lazy"><figcaption>Maquette d'antenne dans un écoulement ensemencé de particules.</figcaption></figure>
+      </div>
+    </div>
+  </article>
+
+  <!-- AXE 4 -->
+  <article class="axis" id="predation">
+    <header><span class="num">04</span><div><div class="k">Biomécanique · interactions proie-prédateur</div><h2>Capturer des proies</h2></div></header>
+    <div class="axis-grid">
+      <div class="prose">
+        <h4>Question</h4>
+        <p>Quelles interactions avec le fluide accompagnent les mouvements de capture très rapides, et comment l'écoulement généré par le prédateur conditionne-t-il l'issue de l'interaction avec la proie ?</p>
+        <h4>Approche</h4>
+        <p>Imagerie à haute vitesse des gestes de capture, reconstruction 3D des appendices, simulation numérique (Navier-Stokes) et visualisation laser des structures tourbillonnaires. Ces travaux prolongent l'étude des signatures aérodynamiques prédateur-proie engagée sur le couple araignée-loup / grillon.</p>
+        <h4>Résultats antérieurs</h4>
+        <ul class="results">
+          <li>Attaque de l'araignée contre fuite du grillon : les modes de vitesse déterminent le succès <a class="ref" href="#/publications?q=velocity modes">Dangles et al., 2006</a></li>
+          <li>Signature aérodynamique des araignées en course <a class="ref" href="#/publications?q=running spiders">Casas et al., 2008</a></li>
+        </ul>
+        <p class="note">Axe en développement : les publications associées seront ajoutées à leur parution.</p>
+        <h4>Méthodes</h4>
+        <p class="kw"><span>caméras rapides</span><span>reconstruction 3D</span><span>CFD</span><span>PIV</span></p>
+      </div>
+      <div class="media">
+        <figure><video src="video/capture-proie.mp4" muted loop playsinline controls preload="metadata"></video><figcaption>Capture de proie filmée à haute vitesse. Vidéo : S. Büsse.</figcaption></figure>
+        <figure class="zoom"><img src="img/proies-planche.webp" alt="Capture de proies : modélisation, visualisation, dispositif" loading="lazy"><figcaption>Modélisation numérique, visualisation des écoulements et dispositif expérimental. Cliquer pour agrandir.</figcaption></figure>
+      </div>
+    </div>
+  </article>
+  </div>
+</section>
+
+<!-- ============ IRBI ============ -->
+<section class="page" data-page="irbi">
+  <div class="pagehead"><div class="wrap">
+    <div class="k">Contexte de recherche</div>
+    <h1>L'Institut de Recherche sur la Biologie de l'Insecte</h1>
+    <p>L'IRBI analyse les interactions entre les insectes et leur environnement biotique et abiotique. Unité mixte de recherche de l'Université de Tours et du CNRS (UMR 7261), il est rattaché au CNRS par l'Institut Écologie et Environnement (INEE).</p>
+    <div class="logos"><img src="img/logo-irbi.webp" alt="IRBI"><img src="img/logo-cnrs.webp" alt="CNRS"><img src="img/logo-tours.webp" alt="Université de Tours"></div>
+  </div></div>
+
+  <div class="wrap">
+    <div class="two">
+      <div><div class="k">Identité</div><h2>Une approche intégrative des sciences de l'insecte</h2></div>
+      <div class="prose">
+        <p>Depuis sa création en 1961, l'unité réunit des chercheurs et enseignants-chercheurs de disciplines variées : écologie, physiologie, génétique, (bio)chimie, physique, bioinformatique et mathématiques. Elle travaille à l'interface de la biologie des organismes, de l'écologie (dans ses dimensions moléculaire, chimique, physique et comportementale) et de la biologie évolutive.</p>
+        <p>Les applications vont de la lutte biologique pour une agriculture durable aux moyens de lutte contre les insectes vecteurs et invasifs, en passant par le biomimétisme et la production d'insectes pour l'alimentation.</p>
+      </div>
+    </div>
+
+    <div class="k">Repères</div>
+    <h2>Quelques dates</h2>
+    <ol class="timeline">
+      <li><b>1961</b><span>Création de l'unité à Tours.</span></li>
+      <li><b>1969</b><span>Sous l'impulsion de Vincent Labeyrie, le laboratoire devient l'Institut de recherches en biocénotique expérimentale des agrosystèmes (IBEAS).</span></li>
+      <li><b>1994</b><span>Recrutement de Jérôme Casas ; ouverture internationale.</span></li>
+      <li><b>2002</b><span>Jérôme Casas prend la direction de l'IRBI. L'unité s'équipe de plateformes d'écologie physique et chimique, de génomique évolutive, de physiologie et de comportement.</span></li>
+      <li><b>Aujourd'hui</b><span>Trois équipes, quatre enjeux transversaux, le réseau régional EntomoCentre. Direction (évaluation Hcéres 2023) : David Giron.</span></li>
+    </ol>
+
+    <div class="k" style="margin-top:70px">Organisation</div>
+    <h2>Trois équipes de recherche</h2>
+    <div class="teams">
+      <div class="team"><span class="tag">Équipe 1</span><h3>IMIP</h3><p class="full">Biodiversité et fonctionnement des interactions micro-organismes / insectes / plantes</p><p>Interactions multitrophiques des insectes avec virus, bactéries, plantes et autres insectes, des médiateurs moléculaires aux génomes, populations et espèces.</p><p class="lead-name">Responsable : E. Huguet, Pr</p></div>
+      <div class="team"><span class="tag">Équipe 2</span><h3>ESORE</h3><p class="full">Évolution sociale et réponses à l'environnement</p><p>Interactions des insectes avec leur environnement social et abiotique, réponses aux stress anthropiques (réchauffement, pesticides, perturbateurs endocriniens). Modèles : parasitoïdes, frelons, termites, fourmis, forficules.</p><p class="lead-name">Responsable : M. Goubault, Pr</p></div>
+      <div class="team hl"><span class="tag">Équipe 3 · équipe de T. Steinmann</span><h3>INOV</h3><p class="full">Interactions organismes-environnement : mécanismes et réponses aux changements globaux</p><p>Réponses des organismes aux variations de l'environnement : biologie thermique, biologie sensorielle et cognition, écologie physique et bioinspiration, écologie du changement global.</p><p class="lead-name">Responsable : S. Pincebourde, DR CNRS</p></div>
+    </div>
+
+    <div class="k" style="margin-top:70px">Animation transversale</div>
+    <h2>Quatre enjeux inter-équipes</h2>
+    <div class="issues">
+      <div><b>#1</b><h4>Biodiversité et environnement</h4><span>S. Boyer, Pr</span></div>
+      <div><b>#2</b><h4>Changement global</h4><span>S. Pincebourde, DR CNRS</span></div>
+      <div><b>#3</b><h4>Insectes, santé et industrie</h4><span>E. Herniou, DR CNRS</span></div>
+      <div><b>#4</b><h4>Interactions insectes – micro-organismes</h4><span>F. Dedeine, MCF</span></div>
+    </div>
+
+    <div class="focus">
+      <div class="k">Focus · équipe INOV</div>
+      <h2>Écologie physique et bioinspiration</h2>
+      <p class="lead">Ce thème de l'équipe INOV aborde les insectes selon quatre axes. C'est le cadre direct des travaux de Thomas Steinmann et de la plateforme d'écologie physique.</p>
+      <div class="focus-grid">
+        <div><b>1</b><p>Locomotion sur surfaces granulaires (sable) et à la surface de l'eau, abordée par la physique.</p></div>
+        <div><b>2</b><p>Dynamique des fluides de la détection des signaux chimiques : micro-physique de l'olfaction, trajet des molécules de phéromone autour du corps et des antennes, probabilité de capture.</p></div>
+        <div><b>3</b><p>Propagation des vibrations dans les habitats complexes (litière forestière) et communication des arthropodes.</p></div>
+        <div><b>4</b><p>Transfert vers des microtechnologies bioinspirées.</p></div>
+      </div>
+      <p>L'approche est principalement expérimentale et repose sur des outils optiques (vibrométrie laser Doppler, PIV tomographique). Les interactions proie-prédateur sont aussi modélisées par la théorie des jeux, en intégrant dynamique des fluides, mouvements des deux protagonistes et structure de l'habitat.</p>
+      <p class="kw"><span>fourmis</span><span>gerris</span><span>gyrins</span><span>papillons nocturnes</span><span>araignées-loups</span><span>grillons</span></p>
+    </div>
+
+    <div class="two" style="margin-top:70px">
+      <div><div class="k">Adresse</div><h2>Campus Grandmont, Tours</h2></div>
+      <div class="prose">
+        <p>Institut de Recherche sur la Biologie de l'Insecte · UMR 7261<br>Faculté des Sciences et Techniques<br>Avenue Monge, Parc Grandmont · 37200 Tours<br>Tél. 02 47 36 69 11 · <a href="mailto:contact.irbi@univ-tours.fr">contact.irbi@univ-tours.fr</a></p>
+        <p><a class="ext" href="https://irbi.univ-tours.fr/" target="_blank" rel="noopener">Site de l'IRBI ↗</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PLATEFORME ============ -->
+<section class="page" data-page="plateforme">
+  <div class="pagehead dark"><div class="wrap">
+    <div class="k">IRBI · CNRS / Université de Tours</div>
+    <h1>Plateforme d'écologie physique</h1>
+    <p>Mesurer les interactions entre organismes et fluides, de la microfluidique aux écoulements tridimensionnels. Responsable technique : Thomas Steinmann, ingénieur de recherche CNRS · Responsable scientifique : Jérôme Casas, professeur.</p>
+  </div></div>
+
+  <div class="wrap">
+    <div class="two">
+      <div>
+        <div class="k">Principe</div>
+        <h2>La vélocimétrie par images de particules (PIV)</h2>
+        <div class="prose">
+          <p>L'écoulement est ensemencé de traceurs et éclairé par une nappe laser. Deux images successives séparées de Δt sont découpées en fenêtres d'interrogation ; la corrélation croisée de chaque paire de fenêtres donne un déplacement moyen, donc un vecteur vitesse.</p>
+          <p>La PIV tomographique et le suivi lagrangien 3D (3D-PTV) étendent ce principe au volume, avec plusieurs caméras synchronisées.</p>
+        </div>
+      </div>
+      <div class="pivbox">
+        <canvas id="piv" aria-label="Démonstration interactive du principe de la PIV"></canvas>
+        <div class="pivctl">
+          <div class="seg" id="pivmode"><button data-m="a" class="on">Image t</button><button data-m="b">Image t + Δt</button><button data-m="ab">Superposition</button><button data-m="v">Champ de vitesse</button></div>
+          <label>Circulation du tourbillon <input type="range" id="gamma" min="0" max="100" value="55"></label>
+          <label>Taille des fenêtres <input type="range" id="win" min="16" max="48" step="8" value="32"></label>
+        </div>
+        <p class="cap">Démonstration : particules advectées par un tourbillon de Lamb-Oseen superposé à un écoulement uniforme ; vecteurs estimés par fenêtre d'interrogation.</p>
+      </div>
+    </div>
+
+    <div class="k" style="margin-top:60px">Équipements</div>
+    <h2>Quatre pôles technologiques</h2>
+    <div class="poles">
+      <div class="pole"><img src="img/tomo-piv.webp" alt="" loading="lazy"><div><span class="k">01 · Eau et air</span><h3>Tomo-PIV / 3D-PTV</h3><h5>Équipements</h5><ul><li>Laser haute puissance à double cavité, haute fréquence</li><li>Quatre caméras rapides</li><li>Particules fluorescentes</li><li>Platines de translation rapides</li></ul><h5>Applications</h5><ul><li>Suivi lagrangien 3D</li><li>Locomotion à la surface de l'eau</li><li>Topographie des écoulements à surface libre</li></ul></div></div>
+      <div class="pole"><img src="img/cuve-mobile.webp" alt="" loading="lazy"><div><span class="k">02 · Cuve mobile eau / huile</span><h3>PIV 2D / stéréoscopique</h3><h5>Équipements</h5><ul><li>Laser continu haute puissance</li><li>Laser haute puissance à double cavité</li><li>Caméra rapide</li><li>Platines de translation à forte capacité de charge</li></ul><h5>Applications</h5><ul><li>Mouvements oscillatoires, battements d'ailes</li><li>Écoulements laminaires finement contrôlés</li><li>Locomotion et olfaction</li></ul></div></div>
+      <div class="pole"><img src="img/piv-air.webp" alt="" loading="lazy"><div><span class="k">03 · Air</span><h3>PIV 2D</h3><h5>Équipements</h5><ul><li>Laser continu haute puissance</li><li>Caméra rapide</li><li>Générateur de particules DEHS</li></ul><h5>Applications</h5><ul><li>Écoulements atmosphériques</li><li>Écoulements autour d'animaux vivants</li><li>Écologie sensorielle, mécanoréception, audition</li></ul></div></div>
+      <div class="pole"><img src="img/micro-canal.webp" alt="" loading="lazy" style="object-fit:contain;background:#fff"><div><span class="k">04 · Air et liquides</span><h3>Microfluidique / µPIV</h3><h5>Équipements</h5><ul><li>Microfabrication de puces</li><li>Éclairage LED, particules fluorescentes</li><li>Microscope, loupe binoculaire</li><li>Micropompe, pousse-seringue</li></ul><h5>Applications</h5><ul><li>Écoulements aux échelles micro et macro</li><li>Microcanaux et microfluidique</li></ul></div></div>
+    </div>
+
+    <div class="k" style="margin-top:60px">Métrologie</div>
+    <h2>Techniques mises en œuvre</h2>
+    <div class="tablewrap"><table class="tech">
+      <thead><tr><th>Technique</th><th>Grandeur mesurée</th><th>Dimension</th><th>Exemples d'application</th></tr></thead>
+      <tbody>
+        <tr><td>PIV 2D</td><td>Champ de vitesse dans un plan</td><td>2D-2C</td><td>Écoulements autour d'appendices, sillages</td></tr>
+        <tr><td>PIV stéréoscopique</td><td>Trois composantes dans un plan</td><td>2D-3C</td><td>Battements, oscillations en cuve</td></tr>
+        <tr><td>PIV tomographique</td><td>Champ de vitesse volumique</td><td>3D-3C</td><td>Sillage tourbillonnaire du gerris</td></tr>
+        <tr><td>3D-PTV / suivi lagrangien</td><td>Trajectoires individuelles de particules</td><td>3D, lagrangien</td><td>Écoulements sous une interface libre</td></tr>
+        <tr><td>µPIV</td><td>Champ de vitesse en microcanal</td><td>2D, échelle µm</td><td>Micro-écoulements, puces</td></tr>
+        <tr><td>Schlieren synthétique</td><td>Topographie d'une surface libre</td><td>2D (hauteur)</td><td>Ondes capillaires, déformation de l'interface</td></tr>
+        <tr><td>Anémométrie laser Doppler</td><td>Vitesse ponctuelle résolue en temps</td><td>0D</td><td>Écoulements oscillants, couches limites</td></tr>
+        <tr><td>Anémométrie fil chaud</td><td>Vitesse ponctuelle haute fréquence</td><td>0D</td><td>Perturbations aérodynamiques</td></tr>
+        <tr><td>Vibrométrie laser Doppler</td><td>Vitesse de vibration d'une surface</td><td>0D / balayage</td><td>Réponse des soies, vibrations du substrat</td></tr>
+        <tr><td>Caméras rapides</td><td>Cinématique</td><td>2D / 3D</td><td>Locomotion, capture de proies</td></tr>
+      </tbody>
+    </table></div>
+
+    <div class="k" style="margin-top:60px">Visualisations</div>
+    <h2>Images expérimentales</h2>
+    <div class="vis">
+      <figure><video src="video/particules-tomo-ptv.mp4" muted loop playsinline controls preload="metadata"></video><figcaption>Particules traceuses dans le fluide.</figcaption></figure>
+      <figure class="zoom"><img src="img/sillage-tourbillon.webp" alt="" loading="lazy"><figcaption>Visualisation de structures tourbillonnaires dans un sillage.</figcaption></figure>
+      <figure class="zoom"><img src="img/impact-goutte.webp" alt="" loading="lazy"><figcaption>Impact d'une goutte à l'interface air-eau, ensemencement pour tomo-PTV.</figcaption></figure>
+      <figure class="zoom"><img src="img/gerris-topographie.webp" alt="" loading="lazy"><figcaption>Topographie de surface libre autour d'un insecte aquatique.</figcaption></figure>
+      <figure class="zoom"><img src="img/plateforme.webp" alt="" loading="lazy"><figcaption>Installation expérimentale de l'IRBI.</figcaption></figure>
+      <figure class="zoom"><img src="img/microfluidique.webp" alt="" loading="lazy"><figcaption>Puce microfluidique et champ de vitesse.</figcaption></figure>
+    </div>
+    <p class="note">Contenu technique adapté du poster « Physical ecology platform » de l'IRBI. Pour une collaboration ou une prestation : <a href="#/contact">contacter la plateforme</a>.</p>
+  </div>
+</section>
+
+<!-- ============ PUBLICATIONS ============ -->
+<section class="page" data-page="publications">
+  <div class="pagehead"><div class="wrap">
+    <div class="k">Production scientifique</div>
+    <h1>Publications</h1>
+    <p>Articles, chapitres, communications et thèse, 2006–2026. Sources : export Google Scholar et profil ResearchGate.</p>
+    <p class="links"><a class="ext" href="https://scholar.google.com/citations?user=KDgg53gAAAAJ&amp;hl=fr" target="_blank" rel="noopener">Google Scholar ↗</a><a class="ext" href="https://www.researchgate.net/profile/Thomas-Steinmann" target="_blank" rel="noopener">ResearchGate ↗</a></p>
+  </div></div>
+  <div class="wrap">
+    <div class="pubtools">
+      <input id="q" type="search" placeholder="Rechercher : titre, auteur, revue, mot-clé…" aria-label="Rechercher une publication">
+      <div class="chips" id="fTheme"></div>
+      <div class="row">
+        <select id="fType" aria-label="Type"><option value="">Tous les types</option></select>
+        <select id="fSort" aria-label="Tri"><option value="desc">Plus récentes d'abord</option><option value="asc">Plus anciennes d'abord</option></select>
+        <label class="chk"><input type="checkbox" id="fFirst"> Premier auteur</label>
+        <button class="btn small" id="bib">Exporter en BibTeX</button>
+      </div>
+    </div>
+    <div class="hist" id="hist" aria-label="Nombre de publications par année"></div>
+    <p class="count" id="count"></p>
+    <div id="list" class="publist"></div>
+  </div>
+</section>
+
+<!-- ============ DIFFUSION ============ -->
+<section class="page" data-page="diffusion">
+  <div class="pagehead"><div class="wrap">
+    <div class="k">Diffusion des connaissances</div>
+    <h1>Diffusion et médiation</h1>
+    <p>Rendre accessibles les résultats de l'écologie physique : films, interventions et événements.</p>
+  </div></div>
+  <div class="wrap">
+    <div class="cards3">
+      <div class="card"><span class="k">Film · 2013</span><h3>Insectes, la physique du petit</h3><p>Documentaire CNRS Images consacré aux travaux de l'équipe ; Thomas Steinmann parmi les référents scientifiques.</p><a class="ext" href="https://images.cnrs.fr/video/4075" target="_blank" rel="noopener">Notice et film ↗</a></div>
+      <div class="card"><span class="k">Intervention</span><h3>Des insectes inspirants</h3><p>Présentation sur le biomimétisme et l'électronique en région Centre-Val de Loire.</p><a class="ext" href="https://cresitt.com/wp-content/uploads/2025/03/1-Insectes-inspirants-CNRS.pdf" target="_blank" rel="noopener">Support ↗</a></div>
+      <div class="card"><span class="k">Événement · 1er juillet 2026</span><h3>Fabuleux Insectes</h3><p>Journée grand public dans les jardins de la préfecture de Tours : microscopes, collections entomologiques, ateliers et conférences avec les chercheurs.</p><a class="ext" href="https://www.centre-limousin-poitou-charente.cnrs.fr/fr/evenement/fabuleux-insectes-venez-explorer-le-monde-fascinant-des-insectes" target="_blank" rel="noopener">Présentation CNRS ↗</a></div>
+    </div>
+    <div class="two" style="margin-top:50px">
+      <figure class="zoom"><img src="img/affiche-fabuleux.webp" alt="Affiche Fabuleux Insectes" loading="lazy"><figcaption>Affiche de la journée Fabuleux Insectes, reproduite avec autorisation.</figcaption></figure>
+      <div class="prose"><h4>Revue de presse</h4>
+        <ul class="presse">
+          <li><a href="https://www.lanouvellerepublique.fr/tours/tours-capitale-europeenne-de-la-recherche-sur-les-insectes-du-29-juin-au-3-juillet-1781714689" target="_blank" rel="noopener">La Nouvelle République · Tours, capitale européenne de la recherche sur les insectes ↗</a></li>
+          <li><a href="https://www.lanouvellerepublique.fr/tours/tours-place-forte-de-l-entomologie-1782836266" target="_blank" rel="noopener">La Nouvelle République · Tours, place forte de l'entomologie ↗</a></li>
+          <li><a href="https://www.cnrs.fr/actualite-du-cnrs/centre-limousin-poitou-charente/Actualites/16249/Suite.aspx" target="_blank" rel="noopener">Actualité CNRS Centre Limousin Poitou-Charentes ↗</a></li>
+          <li><a href="https://www.echosciences-centre-valdeloire.fr/evenements/fabuleux-insectes-venez-explorer-le-monde-fascinant-des-insectes" target="_blank" rel="noopener">Échosciences Centre-Val de Loire ↗</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ GALERIE ============ -->
+<section class="page" data-page="galerie">
+  <div class="pagehead"><div class="wrap">
+    <div class="k">Macrophotographie</div>
+    <h1>Galerie</h1>
+    <p>Photographies naturalistes de Thomas Steinmann : antennes, yeux composés, textures et postures, souvent invisibles à l'œil nu.</p>
+  </div></div>
+  <div class="wrap"><div class="gallery" id="gallery"></div></div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="page" data-page="contact">
+  <div class="pagehead"><div class="wrap">
+    <div class="k">Contact</div>
+    <h1>Contact</h1>
+  </div></div>
+  <div class="wrap">
+    <div class="cards3">
+      <div class="card"><span class="k">Courriel</span><h3>Thomas Steinmann</h3><p>Ingénieur de recherche CNRS<br>Responsable de la plateforme d'écologie physique</p><a class="ext" href="mailto:thomas.steinmann@univ-tours.fr">thomas.steinmann@univ-tours.fr</a></div>
+      <div class="card"><span class="k">Adresse</span><h3>IRBI · UMR 7261</h3><p>Faculté des Sciences et Techniques<br>Avenue Monge, Parc Grandmont<br>37200 Tours</p></div>
+      <div class="card"><span class="k">Profils</span><h3>En ligne</h3><p class="linkcol"><a href="https://www.univ-tours.fr/annuaire/m-thomas-steinmann" target="_blank" rel="noopener">Annuaire de l'Université de Tours ↗</a><a href="https://scholar.google.com/citations?user=KDgg53gAAAAJ&amp;hl=fr" target="_blank" rel="noopener">Google Scholar ↗</a><a href="https://www.researchgate.net/profile/Thomas-Steinmann" target="_blank" rel="noopener">ResearchGate ↗</a><a href="https://www.linkedin.com/in/thomas-steinmann-4a17973a7/" target="_blank" rel="noopener">LinkedIn ↗</a></p></div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div><b>Thomas Steinmann</b> · IRBI · UMR 7261 CNRS – Université de Tours</div>
+  <div>Images et vidéos © Thomas Steinmann sauf mention contraire · crédits individuels indiqués sous les figures.</div>
+</footer>
+
+<div class="lightbox" id="lb" hidden><button class="lb-close" aria-label="Fermer">×</button><button class="lb-prev" aria-label="Précédente">‹</button><figure><img alt=""><figcaption></figcaption></figure><button class="lb-next" aria-label="Suivante">›</button></div>
+<div class="toast" id="toast"></div>
+
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
