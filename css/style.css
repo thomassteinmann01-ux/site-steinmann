@@ -267,3 +267,8 @@ mark{background:#f5d995;padding:0 1px;border-radius:2px}
 .hero-txt{bottom:max(14vh,108px)}
 .hero-legend{bottom:max(13vh,92px)}
 @media(max-width:600px){.research-icons{margin-top:-54px;padding:0 0 32px;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}.research-icons img{width:100%;height:auto;max-width:108px;aspect-ratio:1}.research-icons a{font-size:clamp(10px,2.7vw,13px);line-height:1.25;gap:8px;overflow-wrap:anywhere}.hero-txt{bottom:max(12vh,80px)}}
+
+/* Logos institutionnels communs à toutes les pages */
+.foot .institution-logos{display:flex;align-items:center;justify-content:center;gap:32px;flex-wrap:wrap;width:100%;flex-basis:100%;padding:18px 24px;margin:0 0 16px;background:#fff;border-radius:12px;box-sizing:border-box}
+.foot .institution-logos img{display:block;width:auto;height:64px;max-width:28%;object-fit:contain}
+@media(max-width:600px){.foot .institution-logos{gap:16px;padding:12px}.foot .institution-logos img{height:44px}}
