@@ -293,7 +293,6 @@ const collectionItems = [
   {src:'img/collection%20copie2.jpg',cap:'Collection de coléoptères · Planche 2 · © Thomas Steinmann'},
   {src:'img/collection%20copie3.jpg',cap:'Collection de coléoptères · Planche 3 · © Thomas Steinmann'}
 ];
-$('#collection-gallery').innerHTML = collectionItems.map((it,i) => `<figure data-i="${i}"><img src="${it.src}" alt="Planche de coléoptères ${i+1}" loading="lazy"><figcaption>${it.cap}</figcaption></figure>`).join('');
 $('#collection-gallery figure').forEach(f => f.onclick = () => openLb(collectionItems,+f.dataset.i));
 $$('.zoom').forEach(f => f.addEventListener('click', () => openLb([{src: $('img', f).src, cap: $('figcaption', f).textContent.replace(' Cliquer pour agrandir.', '')}], 0)));
 
