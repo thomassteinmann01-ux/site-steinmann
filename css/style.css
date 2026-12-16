@@ -258,3 +258,5 @@ mark{background:#f5d995;padding:0 1px;border-radius:2px}
 .ax img.axis-card-photo{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
 .ax img.axis-card-icon{position:absolute;bottom:0;left:50%;transform:translateX(-50%);width:84px;height:84px;aspect-ratio:1;object-fit:contain;padding:4px;background:#fff;border-radius:50%;box-shadow:0 2px 8px #0d3b4520}
 .ax>div.axis-card-visual+div{padding-top:10px}
+
+.ax video.axis-card-photo{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;background:#eee}
