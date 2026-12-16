@@ -170,7 +170,7 @@ const piv = (() => {
     // légende
     c.fillStyle = '#cfe3e6'; c.font = '12px "IBM Plex Mono", monospace';
     const lab = {a: 'Image 1 · t', b: 'Image 2 · t + Δt', ab: 'Superposition · bleu = t, ambre = t + Δt', v: 'Corrélation par fenêtres ' + $('#win').value + ' px → vecteurs vitesse'}[mode];
-    c.fillText(lab, 12, H - 12);
+    c.fillText(window.siteLanguage?.()==='en' ? ({a:'Image 1 · t',b:'Image 2 · t + Δt',ab:'Overlay · blue = t, amber = t + Δt',v:'Window correlation '+$('#win').value+' px → velocity vectors'}[mode]) : lab, 12, H - 12);
   }
   $$('#pivmode button').forEach(b => b.addEventListener('click', () => { $$('#pivmode button').forEach(x => x.classList.remove('on')); b.classList.add('on'); mode = b.dataset.m; draw(); }));
   $('#gamma').addEventListener('input', draw); $('#win').addEventListener('input', () => { if (mode !== 'v') { mode = 'v'; $$('#pivmode button').forEach(x => x.classList.toggle('on', x.dataset.m === 'v')); } draw(); });
