@@ -283,3 +283,8 @@ mark{background:#f5d995;padding:0 1px;border-radius:2px}
 .institution-banner{display:flex;align-items:center;justify-content:center;gap:clamp(20px,5vw,64px);padding:12px 5vw;background:#fff;border-bottom:1px solid var(--rule)}
 .institution-banner img{display:block;height:52px;width:auto;max-width:27%;object-fit:contain}
 @media(max-width:600px){.institution-banner{gap:16px;padding:8px 5vw}.institution-banner img{height:36px}}
+
+/* Vignettes de médiation, sans modifier les cartes des autres rubriques. */
+.page[data-page="diffusion"] .diffusion-thumb{display:block;width:100%;height:130px;object-fit:cover;border-radius:8px;margin:0 0 16px;background:var(--ice)}
+.page[data-page="diffusion"] .diffusion-thumb[src*="affiche-fabuleux"]{object-fit:contain;background:#fff}
+.page[data-page="diffusion"] .diffusion-thumb[src*="ytimg.com"]{object-fit:contain;background:#102e36}
