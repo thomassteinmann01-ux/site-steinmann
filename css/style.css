@@ -260,3 +260,10 @@ mark{background:#f5d995;padding:0 1px;border-radius:2px}
 .ax>div.axis-card-visual+div{padding-top:10px}
 
 .ax video.axis-card-photo{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;background:#eee}
+
+/* Icônes à cheval sur la transition entre la bannière et le contenu */
+.research-icons{position:relative;z-index:2;margin-top:-72px;padding:0 0 42px}
+.research-icons img{border-radius:50%;background:#fff;box-shadow:0 4px 16px #0d3b4526}
+.hero-txt{bottom:max(14vh,108px)}
+.hero-legend{bottom:max(13vh,92px)}
+@media(max-width:600px){.research-icons{margin-top:-54px;padding:0 0 32px;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}.research-icons img{width:100%;height:auto;max-width:108px;aspect-ratio:1}.research-icons a{font-size:clamp(10px,2.7vw,13px);line-height:1.25;gap:8px;overflow-wrap:anywhere}.hero-txt{bottom:max(12vh,80px)}}
