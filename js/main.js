@@ -287,7 +287,14 @@ $('.lb-prev', lb).onclick = () => { lbIdx = (lbIdx - 1 + lbItems.length) % lbIte
 $('.lb-next', lb).onclick = () => { lbIdx = (lbIdx + 1) % lbItems.length; showLb(); };
 addEventListener('keydown', e => { if (lb.hidden) return; if (e.key === 'Escape') closeLb(); if (e.key === 'ArrowLeft') $('.lb-prev', lb).click(); if (e.key === 'ArrowRight') $('.lb-next', lb).click(); });
 const galItems = GALLERY.map(([t, d], i) => ({src: `img/macro-${String(i + 1).padStart(2, '0')}.webp`, cap: `<b>${esc(t)}</b> · ${esc(d)} · © Thomas Steinmann`}));
-$$('#gallery figure').forEach(f => f.onclick = () => openLb(galItems, +f.dataset.i));
+$('#gallery figure').forEach(f => f.onclick = () => openLb(galItems, +f.dataset.i));
+const collectionItems = [
+  {src:'img/COLLECTION%20copie.jpg',cap:'Collection de coléoptères · Planche 1 · © Thomas Steinmann'},
+  {src:'img/collection%20copie2.jpg',cap:'Collection de coléoptères · Planche 2 · © Thomas Steinmann'},
+  {src:'img/collection%20copie3.jpg',cap:'Collection de coléoptères · Planche 3 · © Thomas Steinmann'}
+];
+$('#collection-gallery').innerHTML = collectionItems.map((it,i) => `<figure data-i="${i}"><img src="${it.src}" alt="Planche de coléoptères ${i+1}" loading="lazy"><figcaption>${it.cap}</figcaption></figure>`).join('');
+$('#collection-gallery figure').forEach(f => f.onclick = () => openLb(collectionItems,+f.dataset.i));
 $$('.zoom').forEach(f => f.addEventListener('click', () => openLb([{src: $('img', f).src, cap: $('figcaption', f).textContent.replace(' Cliquer pour agrandir.', '')}], 0)));
 
 /* =========================================================
