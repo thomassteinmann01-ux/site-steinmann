@@ -304,3 +304,8 @@ $$('video').forEach(v => vio.observe(v));
 
 route();
 })();
+
+// Dessins originaux : agrandissement sans légende.
+const sketchFigures = Array.from(document.querySelectorAll('#sketch-gallery figure'));
+const sketchItems = sketchFigures.map(f => ({src:f.querySelector('img').getAttribute('src'),cap:''}));
+sketchFigures.forEach((f,i)=>f.addEventListener('click',()=>openLb(sketchItems,i)));
