@@ -228,6 +228,11 @@ function renderHist(list) {
   const mx = Math.max(...Object.values(all));
   $('#hist').innerHTML = years.map(y => `<div class="${sel[y] ? 'has' : ''}" style="height:${((sel[y] || 0) / mx * 100) || 2}%" data-t="${y} : ${sel[y] || 0}">${y % 2 === 0 ? `<span>${y}</span>` : ''}</div>`).join('');
 }
+function pubThumb(p) {
+  const fallback = {air:'grillon-soies.webp', eau:'gerris.webp', odeur:'antennes-papillon.webp', predation:'araignée.png', methode:'tomo-piv.webp'};
+  const src = p.image || fallback[p.theme] || 'tomo-piv.webp';
+  return `<img class="pub-thumb" src="img/${encodeURIComponent(src)}" alt="" loading="lazy" decoding="async" width="112" height="84">`;
+}
 function renderPubs(flash) {
   const list = filtered(); const q = $('#q').value.trim();
   $('#count').textContent = `${list.length} référence${list.length > 1 ? 's' : ''} sur ${PUBS.length}`;
@@ -237,7 +242,7 @@ function renderPubs(flash) {
     const authors = highlight(p.authors, q).replace(/(Steinmann, T\.)/, '<b>$1</b>');
     const vol = p.vol ? ` · ${p.vol}${p.num ? '(' + p.num + ')' : ''}` : '';
     const link = p.doi ? `<a href="https://doi.org/${p.doi}" target="_blank" rel="noopener">DOI ↗</a>` : `<a href="https://scholar.google.com/scholar?q=${encodeURIComponent(p.title)}" target="_blank" rel="noopener">Scholar ↗</a>`;
-    return `<div class="pub${flash && q ? ' flash' : ''}"><span class="y">${p.y}</span><div><p class="t">${highlight(p.title, q)}</p><div class="a">${authors}</div><div class="v">${highlight(p.venue, q)}${vol}${p.pages ? ' · ' + p.pages : ''}</div>
+    return `<div class="pub${flash && q ? ' flash' : ''}"><div class="pub-side">${pubThumb(p)}<span class="y">${p.y}</span></div><div class="pub-body"><p class="t">${highlight(p.title, q)}</p><div class="a">${authors}</div><div class="v">${highlight(p.venue, q)}${vol}${p.pages ? ' · ' + p.pages : ''}</div>
       <div class="meta"><span class="tag">${TYPES[p.type]}</span><span class="tag">${THEMES[p.theme]}</span>${link}<button data-cite="${i}">Citer</button><button data-bib="${i}">BibTeX</button></div></div></div>`;
   }).join('') || '<p>Aucune référence ne correspond à ces critères.</p>';
   $$('#list [data-cite]').forEach(b => b.onclick = () => copy(cite(PUBS[b.dataset.cite]), 'Citation copiée'));
@@ -263,7 +268,7 @@ renderChips(); renderPubs();
 
 // Dernières publications (accueil)
 $('#latest').innerHTML = [...PUBS].sort((a, b) => b.y - a.y).slice(0, 3).map(p =>
-  `<div class="pub"><span class="y">${p.y}</span><div><p class="t">${esc(p.title)}</p><div class="a">${esc(p.authors).replace(/(Steinmann, T\.)/, '<b>$1</b>')}</div><div class="v">${esc(p.venue)}</div></div></div>`).join('');
+  `<div class="pub"><div class="pub-side">${pubThumb(p)}<span class="y">${p.y}</span></div><div class="pub-body"><p class="t">${esc(p.title)}</p><div class="a">${esc(p.authors).replace(/(Steinmann, T\.)/, '<b>$1</b>')}</div><div class="v">${esc(p.venue)}</div></div></div>`).join('');
 
 /* =========================================================
    Galerie + visionneuse

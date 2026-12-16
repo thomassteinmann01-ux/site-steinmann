@@ -235,3 +235,10 @@ mark{background:#f5d995;padding:0 1px;border-radius:2px}
   .publist .pub{grid-template-columns:1fr;gap:4px}
 }
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+/* Illustrations thématiques des publications */
+.publist .pub{grid-template-columns:112px minmax(0,1fr);align-items:start}
+.pub-side{display:flex;flex-direction:column;gap:6px;align-items:flex-start}
+.pub-thumb{display:block;width:112px;height:84px;object-fit:contain;background:#fff;border:1px solid var(--rule);border-radius:8px}
+.pub-body{min-width:0;overflow-wrap:anywhere}
+@media(max-width:600px){.publist .pub{grid-template-columns:72px minmax(0,1fr);gap:12px}.pub-thumb{width:72px;height:58px}.pub .y{font-size:15px}}
