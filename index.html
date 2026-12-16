@@ -375,36 +375,6 @@
 
 <script src="js/data.js"></script>
 <script src="js/main.js?v=collections-3"></script>
-<style>
-.sketch-decoration{display:flex;justify-content:center;align-items:center;gap:clamp(20px,7vw,100px);padding:12px 0 20px;pointer-events:none;overflow:hidden}
-.sketch-decoration canvas{display:block;width:clamp(100px,19vw,210px);height:140px;object-fit:contain;opacity:.76;animation:sketch-appear .8s ease both}
-@keyframes sketch-appear{from{opacity:0}to{opacity:.76}}
-@media(max-width:600px){.sketch-decoration canvas{height:90px;width:28vw}.sketch-decoration{gap:12px}}
-@media(prefers-reduced-motion:reduce){.sketch-decoration canvas{animation:none}}
-</style>
-<script>
-(() => {
- const sources=["sketches/Sketches02.jpg","sketches/Sketches03.jpg","sketches/Sketches04.jpg","sketches/Sketches05.jpg","sketches/Sketches06.jpg","sketches/Sketches07.jpg","sketches/Sketches08.jpg","sketches/Sketches09.jpg","sketches/Sketches10.jpg","sketches/Sketches11.jpg","sketches/Sketches12.jpg"];
- const shuffled=sources.slice();
- for(let i=shuffled.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[shuffled[i],shuffled[j]]=[shuffled[j],shuffled[i]];}
- let next=0;
- function draw(src,host){
-   const image=new Image();
-   image.onload=()=>{
-     const canvas=document.createElement('canvas'), scale=Math.min(1,650/Math.max(image.naturalWidth,image.naturalHeight));
-     canvas.width=Math.max(1,Math.round(image.naturalWidth*scale));canvas.height=Math.max(1,Math.round(image.naturalHeight*scale));
-     const ctx=canvas.getContext('2d',{willReadFrequently:true});ctx.drawImage(image,0,0,canvas.width,canvas.height);
-     const pixels=ctx.getImageData(0,0,canvas.width,canvas.height),p=pixels.data;
-     for(let i=0;i<p.length;i+=4){const light=Math.min(p[i],p[i+1],p[i+2]);const a=Math.max(0,Math.min(1,(250-light)/235));if(a<.035){p[i+3]=0;continue;}for(let k=0;k<3;k++)p[i+k]=Math.max(0,Math.min(255,(p[i+k]-255*(1-a))/a));p[i+3]=Math.round(p[i+3]*a);}
-     ctx.putImageData(pixels,0,0);canvas.style.transform='rotate('+((Math.random()-.5)*8).toFixed(1)+'deg)';host.append(canvas);
-   };image.src=src;
- }
- const observer=new IntersectionObserver(entries=>{for(const entry of entries){if(!entry.isIntersecting)continue;observer.unobserve(entry.target);for(let i=0;i<2;i++)draw(shuffled[next++%shuffled.length],entry.target);}}, {rootMargin:'150px'});
- document.querySelectorAll('main > .page').forEach(page=>{
-   const anchor=page.querySelector('.pagehead')||page.querySelector('.two.intro');if(!anchor)return;
-   const host=document.createElement('div');host.className='sketch-decoration';host.setAttribute('aria-hidden','true');anchor.after(host);observer.observe(host);
- });
-})();
-</script>
+
 </body>
 </html>
