@@ -242,3 +242,13 @@ mark{background:#f5d995;padding:0 1px;border-radius:2px}
 .pub-thumb{display:block;width:112px;height:84px;object-fit:contain;background:#fff;border:1px solid var(--rule);border-radius:8px}
 .pub-body{min-width:0;overflow-wrap:anywhere}
 @media(max-width:600px){.publist .pub{grid-template-columns:72px minmax(0,1fr);gap:12px}.pub-thumb{width:72px;height:58px}.pub .y{font-size:15px}}
+
+/* Identité visuelle des quatre axes */
+.research-icons{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;padding:36px 0 42px;text-align:center}
+.research-icons a{display:flex;flex-direction:column;align-items:center;gap:12px;color:var(--petrol);font-weight:600;text-decoration:none}
+.research-icons img{width:144px;height:144px;max-width:100%;object-fit:contain;transition:transform .2s}
+.research-icons a:hover img{transform:translateY(-4px)}
+.ax img.axis-card-icon{width:100%;height:160px;object-fit:contain;padding:12px;background:transparent}
+.axis-heading-icon{width:88px;height:88px;object-fit:contain;flex-shrink:0}
+.pub-thumb.thematic-icon{width:84px;height:84px;border:0;background:transparent;border-radius:50%}
+@media(max-width:600px){.research-icons{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;padding:24px 0 32px}.research-icons img{width:108px;height:108px}.axis-heading-icon{width:64px;height:64px}.pub-thumb.thematic-icon{width:58px;height:58px}}

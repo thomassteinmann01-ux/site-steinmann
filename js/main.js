@@ -230,8 +230,8 @@ function renderHist(list) {
 }
 function pubThumb(p) {
   const fallback = {air:'grillon-soies.webp', eau:'gerris.webp', odeur:'antennes-papillon.webp', predation:'araignée.png', methode:'tomo-piv.webp'};
-  const src = p.image || fallback[p.theme] || 'tomo-piv.webp';
-  return `<img class="pub-thumb" src="img/${encodeURIComponent(src)}" alt="" loading="lazy" decoding="async" width="112" height="84">`;
+  const src = ['air','eau','odeur','predation'].includes(p.theme) ? `icone-${p.theme}.webp` : (p.image || fallback[p.theme] || 'tomo-piv.webp');
+  return `<img class="pub-thumb${src.startsWith('icone-') ? ' thematic-icon' : ''}" src="img/${encodeURIComponent(src)}" alt="" loading="lazy" decoding="async" width="112" height="84">`;
 }
 function renderPubs(flash) {
   const list = filtered(); const q = $('#q').value.trim();
